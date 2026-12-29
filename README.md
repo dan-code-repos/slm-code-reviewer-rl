@@ -188,7 +188,6 @@ Common repairs performed automatically:
 ai-code-reviewer-rl/
 ├── README.md                              # Project documentation & quickstart
 ├── architecture.md                        # Technical design & mathematical formulation
-├── agent.md                               # Operational protocol & self-healing specification
 ├── demo_e2e.py                            # Automated end-to-end demo runner
 ├── pyproject.toml                         # Project metadata and dependencies
 ├── config/
